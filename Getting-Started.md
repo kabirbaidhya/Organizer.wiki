@@ -9,8 +9,7 @@ And run `composer install` or `update`
 
 ## Step 1: Configuration
 Configuring as simple as:
-
-	        // Organizer Config
+		// Organizer Config
 		$config = [
 			'serverUrl'	=> 'http://localhost/<your-project>/',
 			'javascript'	=> [
@@ -27,18 +26,18 @@ Just set the parameters and it's done.
 
 ## Step 2: Creating a bundle of js files
 
-                $js = \Gckabir\Organizer\OZR::organizeJS('homepage-js', array(
+		$js = \Gckabir\Organizer\OZR::organizeJS('homepage-js', array(
 			'javascript1',
 			'javascript2',
 		));
 
-                // Additional files could be added like this
+		// Additional files could be added like this
 		$js->add(array(
 			'javascript3',			
 			'javascript4'
 		));
                 
-                // merge all files & build the bundle
+		// merge all files & build the bundle
                 $js->build();
 ## Step 3: Using the bundle in html
 	<?php $js->includeHere() ?>
@@ -47,6 +46,5 @@ Just set the parameters and it's done.
 Or
 
 	<script type="text/javascript" src="<?php echo $js->build() ?>"></script>
-
 
 
