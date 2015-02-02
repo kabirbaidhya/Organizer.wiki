@@ -41,9 +41,9 @@ Just set the parameters and it's done.
                 // merge all files & build the bundle
                 $js->build();
 ## Step 3: Using the bundle in html
-    <?php $js->includeHere() ?>
+     <?php $js->includeHere() ?>
 Or
-    <script type="text/javascript" src="<?php $js->build() ?>"></script>
+     <script type="text/javascript" src="<?php $js->build() ?>"></script>
 
 
 
