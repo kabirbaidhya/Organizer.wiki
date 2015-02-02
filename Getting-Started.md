@@ -42,9 +42,10 @@ Just set the parameters and it's done.
                 $js->build();
 ## Step 3: Using the bundle in html
 	<script type="text/javascript" src="<?php echo $js->build() ?>"></script>
-	<?php $js->includeHere() ?>
+
 Or
 
+	<?php $js->includeHere() ?>
 
 
 
