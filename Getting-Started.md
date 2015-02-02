@@ -38,7 +38,7 @@ Just set the parameters and it's done.
 		));
                 
 		// merge all files & build the bundle
-                $js->build();
+		$js->build();
 ## Step 3: Using the bundle in html
 	<?php $js->includeHere() ?>
 
