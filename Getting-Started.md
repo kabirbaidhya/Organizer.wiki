@@ -12,10 +12,10 @@ Configuring as simple as:
 
 		// Organizer Config
 		$config = [
-			'serverUrl'	=> 'http://localhost/<your-project>/',
+			'serverUrl'	=> 'http://localhost/<your-project>/',  // Site's base url
 			'javascript'	=> [
 				'useStrict'=> false,
-				'basePath' 	=> 'js/',
+				'basePath' 	=> 'js/',  // a directory containing all js files
 				'minify'	=> false,
 				'cache'		=> false,
 			]
