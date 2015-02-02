@@ -9,6 +9,7 @@ And run `composer install` or `update`
 
 ## Step 1: Configuration
 Configuring as simple as:
+
 		// Organizer Config
 		$config = [
 			'serverUrl'	=> 'http://localhost/<your-project>/',
